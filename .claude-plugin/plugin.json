@@ -1,0 +1,8 @@
+{
+  "name": "choir-ui",
+  "version": "0.1.0",
+  "description": "Manage the choir observability UI (Next.js) from any CC session",
+  "author": { "name": "mercurai" },
+  "keywords": ["choir", "ui", "adapter"],
+  "repository": "https://github.com/mercurai/choir"
+}
